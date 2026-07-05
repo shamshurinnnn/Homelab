@@ -23,3 +23,7 @@
 ## Цель
 
 Домашний сервер для изучения DevOps и размещения собственных сервисов.
+## Learning Progress
+
+- [x] Git initialized
+- [x] First commit
